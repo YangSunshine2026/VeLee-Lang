@@ -7,3 +7,7 @@ A programming language. The design concept is "All in pursuit of agile coding".
 
 ## 📖 Introduction
 VeLee contains basic data types, standard input/output libraries, conditional judgment and loops, functional features, and meta.
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
